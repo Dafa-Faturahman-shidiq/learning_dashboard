@@ -155,4 +155,4 @@ learning-dashboard/
 
 ## Lisensi
 
-Proyek ini dibuat untuk tujuan pembelajaran. Hak cipta © 2026 [Nama Kamu].
+Proyek ini dibuat untuk tujuan pembelajaran. Hak cipta © 2026 Dafa Faturahman Shidiq.
